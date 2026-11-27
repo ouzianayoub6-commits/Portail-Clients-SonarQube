@@ -1,0 +1,14 @@
+[
+    {
+        "id": "client_demo_1",
+        "name": "Sara Amrani",
+        "email": "sara@example.com",
+        "phone": "0612345678"
+    },
+    {
+        "id": "client_demo_2",
+        "name": "Youssef Karim",
+        "email": "youssef@example.com",
+        "phone": "0623456789"
+    }
+]
